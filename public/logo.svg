@@ -1,0 +1,13 @@
+<svg viewBox="0 0 800 200" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+  <g>
+    <!-- Left Wing -->
+    <polygon points="40,40 110,110 160,160 110,160 40,90" />
+    <!-- Square -->
+    <rect x="40" y="125" width="40" height="40" />
+    <!-- Right Column/Wing -->
+    <polygon points="175,80 220,40 220,160 175,160" />
+    <!-- Text -->
+    <text x="250" y="115" font-family="sans-serif" font-weight="900" font-size="64" letter-spacing="4">METROMANIAC</text>
+    <text x="500" y="160" font-family="sans-serif" font-weight="400" font-size="36" letter-spacing="4">STUDIOS</text>
+  </g>
+</svg>

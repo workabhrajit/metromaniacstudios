@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: var(--font-syncopate), "Inter", sans-serif;
+  --font-mono: var(--font-space-mono), "JetBrains Mono", monospace;
+
+  /* Sleek dark/slate palette with a stark cyber-neon accent for 500 */
+  --color-metro-50: #fbf5ff;
+  --color-metro-100: #e9d5ff;
+  --color-metro-200: #d8b4fe;
+  --color-metro-300: #c084fc;
+  --color-metro-400: #a78bfa;
+  --color-metro-500: #7c3aed;
+  /* Primary Accent (Sharp) */
+  --color-metro-600: #4c1d95;
+  /* Muted purple */
+  --color-metro-700: #2a0a55;
+  /* Border color */
+  --color-metro-800: #150822;
+  /* Panel background */
+  --color-metro-900: #0b0412;
+  /* Deep background */
+  --color-metro-950: #05010a;
+  /* Deepest background */
+}
+
+@custom-variant dark (&:is(.dark *));
+
+@layer base {
+  :root {
+    --background: #f8fafc;
+    --foreground: #050505;
+  }
+
+  .dark {
+    --background: #050505;
+    --foreground: #f8fafc;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    @apply font-mono antialiased transition-colors duration-300;
+  }
+}
+
+/* Custom noise overlay for premium feel */
+.bg-noise {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
